@@ -1,0 +1,11 @@
+build/
+*.o
+*.a
+*.so
+*.sock
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+.vscode/
+.idea/
